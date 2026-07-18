@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm Somanath Baliarsingh 
+
+## Building a Detection Engineering Portfolio
+
+This GitHub documents my journey toward becoming a Detection Engineer through hands-on engineering, continuous learning, and real-world security research.
+
+My focus is not just writing detection rules—it's understanding attacker behavior, designing reliable detections, validating them, reducing false positives, and documenting every engineering decision.
 
 <!--
 **somnath199/somnath199** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
