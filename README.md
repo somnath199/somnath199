@@ -1,3 +1,5 @@
+## Engineering Philosophy
+
 # Hi, I'm Somanath Baliarsingh 
 
 ## ## Building Detection Engineering Projects with Research, Validation, and Documentation
@@ -7,14 +9,15 @@ This GitHub documents my journey toward becoming a Detection Engineer through ha
 My focus is not just writing detection rules—it's understanding attacker behavior, designing reliable detections, validating them, reducing false positives, and documenting every engineering decision.
 
 ---
+---
 
 ## 🎯 My Mission
 
-My goal is to build a Detection Engineering portfolio that demonstrates practical engineering, structured documentation, and continuous improvement.
+To build Detection Engineering projects that demonstrate structured thinking, practical implementation, rigorous validation, and continuous improvement.
 
-Rather than collecting detection rules, I focus on understanding attacker behavior, identifying the required telemetry, validating detections, reducing false positives, and documenting the reasoning behind every engineering decision.
+Every repository reflects an engineering-first approach where detections are researched, designed, tested, documented, and refined before being considered complete.
 
-Every repository in this profile represents a step toward mastering Detection Engineering through research, implementation, validation, and knowledge sharing.
+The objective is not simply to publish detection rules, but to build reliable detection content that others can understand, validate, and build upon.
 
 <!--
 **somnath199/somnath199** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
