@@ -1,8 +1,8 @@
 # Hi, I'm Somanath Baliarsingh 
 
-## Engineering Philosophy
+## My Engineering Philosophy
 
-## ## Building Detection Engineering Projects with Research, Validation, and Documentation
+## Detection Engineering Through Research, Validation, and Continuous Improvement
 
 This GitHub documents my journey toward becoming a Detection Engineer through hands-on engineering, continuous learning, and real-world security research.
 
@@ -10,7 +10,7 @@ My focus is not just writing detection rules—it's understanding attacker behav
 
 ---
 
-## 🎯 Engineering Principles
+## 🎯 My Engineering Principles
 
 To build Detection Engineering projects that demonstrate structured thinking, practical implementation, rigorous validation, and continuous improvement.
 
