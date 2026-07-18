@@ -1,6 +1,6 @@
 # Hi, I'm Somanath Baliarsingh 
 
-## Building a Detection Engineering Portfolio
+## ## Building Detection Engineering Projects with Research, Validation, and Documentation
 
 This GitHub documents my journey toward becoming a Detection Engineer through hands-on engineering, continuous learning, and real-world security research.
 
